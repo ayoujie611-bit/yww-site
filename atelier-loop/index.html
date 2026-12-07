@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>atelier Loop by shiho｜中崎町のネイルサロン｜痛ネイル・手描きアート・個性派ネイル</title>
+<meta name="description" content="大阪市北区・中崎町駅徒歩4分。芸大出身ネイリストによる繊細な手描きアート、痛ネイル、ニュアンス、個性派デザインが得意なプライベートネイルサロン atelier Loop by shiho。アートし放題コースが人気。">
+<style>
+  :root{
+    --rose:#b4656f; --rose-dark:#8c4a54; --rose-light:#faf0ee;
+    --cream:#fdfaf7; --beige:#f6efe8; --gold:#b08d57; --ink:#3a3230;
+    --muted:#8a7d78; --line:#eadfd8; --ig:#c13584;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--cream);line-height:1.8;font-size:15px;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block;background:var(--beige)}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0}
+  .sec-label{font-size:11px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;text-align:center;margin-bottom:10px;font-weight:600}
+  .sec-title{font-size:23px;font-weight:700;text-align:center;line-height:1.55;margin-bottom:14px;color:var(--rose-dark)}
+  .sec-lead{text-align:center;color:var(--muted);font-size:14px;margin-bottom:34px}
+  /* demo banner */
+  .demo-banner{background:#8a2f2b;color:#fff;text-align:center;font-size:12.5px;line-height:1.6;padding:10px 16px;font-weight:600}
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(253,250,247,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .header-in{max-width:640px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between}
+  .logo{font-size:16px;font-weight:800;color:var(--rose-dark);letter-spacing:.04em}
+  .logo small{display:block;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:.14em}
+  .header-tel{font-size:12px;font-weight:700;color:var(--rose);border:1.5px solid var(--rose);border-radius:999px;padding:6px 14px}
+  /* hero */
+  .hero{padding:0;background:var(--rose-dark);color:#fff}
+  .hero-img{height:300px;object-fit:cover;width:100%;opacity:.92}
+  .hero-body{padding:34px 0 40px;text-align:center}
+  .hero-tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+  .hero-tags span{font-size:11.5px;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 12px;letter-spacing:.05em}
+  .hero h1{font-size:27px;line-height:1.5;font-weight:800;margin-bottom:14px}
+  .hero h1 em{font-style:normal;color:#f3d9c8}
+  .hero p{font-size:14px;color:#f3e7e2;margin-bottom:24px}
+  .hero-badges{display:flex;justify-content:center;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+  .hero-badges div{text-align:center}
+  .hero-badges b{display:block;font-size:19px;color:#f3d9c8}
+  .hero-badges small{font-size:11px;color:#e3ccc4}
+  /* buttons */
+  .btn{display:block;text-align:center;font-weight:800;border-radius:999px;padding:15px 20px;font-size:16px;letter-spacing:.04em}
+  .btn-ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;box-shadow:0 6px 18px rgba(193,53,132,.35)}
+  .btn-mail{background:#fff;color:var(--rose-dark);border:2px solid var(--rose-dark)}
+  .cta-stack{display:grid;gap:12px}
+  .cta-note{text-align:center;font-size:12px;color:var(--muted);margin-top:10px}
+  .final .cta-note{color:#e3ccc4}
+  /* worries */
+  .worries{background:var(--beige)}
+  .worry-list{display:grid;gap:10px}
+  .worry-list li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 44px;position:relative;font-size:14.5px;font-weight:600}
+  .worry-list li::before{content:"✓";position:absolute;left:16px;top:13px;color:var(--gold);font-weight:900}
+  .worries .closing{text-align:center;margin-top:26px;font-size:16px;font-weight:700;color:var(--rose-dark);line-height:1.7}
+  /* reasons */
+  .reason{display:grid;gap:8px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px;margin-bottom:14px}
+  .reason .num{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:800}
+  .reason h3{font-size:17px;color:var(--rose-dark)}
+  .reason p{font-size:14px;color:#5c504c}
+  /* menu */
+  .menu-sec{background:var(--rose-light)}
+  .menu-card{background:#fff;border-radius:16px;padding:22px 20px;margin-bottom:14px;border:1px solid #f0ddd6}
+  .menu-card h3{font-size:16.5px;color:var(--rose-dark);margin-bottom:6px}
+  .menu-card .pop{display:inline-block;background:#8a2f2b;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+  .menu-card p{font-size:13.5px;color:#5c504c;margin-bottom:12px}
+  .price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .price-row .first{background:var(--rose);color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px}
+  .price-row .price{font-size:22px;font-weight:800;color:var(--rose-dark)}
+  .price-row .price small{font-size:12px;font-weight:600;color:var(--muted)}
+  .price-row .normal{font-size:12.5px;color:var(--muted);text-decoration:line-through}
+  .menu-note{font-size:12px;color:var(--muted);text-align:center}
+  /* gallery */
+  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .gallery-grid figure{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+  .gallery-grid img{height:170px;width:100%;object-fit:cover}
+  .gallery-grid figcaption{font-size:12.5px;font-weight:700;color:var(--rose-dark);padding:10px 12px;text-align:center}
+  /* staff */
+  .staff-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;margin-bottom:14px}
+  .staff-card .role{font-size:12px;color:var(--gold);letter-spacing:.15em;font-weight:700}
+  .staff-card h3{font-size:20px;color:var(--rose-dark);margin:4px 0 4px}
+  .staff-card .kana{font-size:12px;color:var(--muted);margin-bottom:12px}
+  .staff-card p{font-size:14px;color:#5c504c;margin-bottom:14px}
+  .cred{display:flex;flex-wrap:wrap;gap:8px}
+  .cred span{background:var(--beige);border:1px solid var(--line);font-size:12px;border-radius:999px;padding:4px 12px;font-weight:600}
+  /* voices */
+  .voices-sec{background:var(--beige)}
+  .voice{background:#fff;border-radius:16px;padding:22px 20px;margin-bottom:14px;border:1px solid var(--line)}
+  .voice .stars{color:var(--gold);letter-spacing:.2em;font-size:14px;margin-bottom:8px}
+  .voice p{font-size:14px;margin-bottom:10px}
+  .voice .who{font-size:12.5px;color:var(--muted);font-weight:700}
+  .sample-note{font-size:11.5px;color:var(--muted);text-align:center;margin-top:6px}
+  /* access */
+  .access-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .access-table th,.access-table td{padding:13px 16px;font-size:14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  .access-table th{width:32%;background:var(--beige);color:var(--rose-dark);font-weight:700;white-space:nowrap}
+  .access-table tr:last-child th,.access-table tr:last-child td{border-bottom:none}
+  .access-table a{color:var(--rose);font-weight:700;word-break:break-all}
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+  .faq-item h3{font-size:15px;color:var(--rose-dark);margin-bottom:8px}
+  .faq-item h3::before{content:"Q. ";color:var(--gold);font-weight:800}
+  .faq-item p{font-size:14px;color:#5c504c}
+  .faq-item p::before{content:"A. ";color:var(--gold);font-weight:800}
+  /* final cta */
+  .final{background:var(--rose-dark);color:#fff;text-align:center}
+  .final .sec-title{color:#fff}
+  .final p{color:#f3e7e2;font-size:14px;margin-bottom:26px}
+  /* footer */
+  footer{background:#2e2624;color:#c4b4ac;text-align:center;padding:34px 20px 110px;font-size:12.5px;line-height:1.9}
+  footer .f-name{color:#fff;font-size:15px;font-weight:800;margin-bottom:6px}
+  /* sticky cta */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+  .sticky-in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px}
+  .sticky a{text-align:center;font-size:13px;font-weight:800;border-radius:10px;padding:12px 4px}
+  .sticky .s-tel{background:var(--beige);color:var(--rose-dark);border:1.5px solid var(--rose)}
+  .sticky .s-ig{background:linear-gradient(45deg,#e6683c,#dc2743,#bc1888);color:#fff}
+  .sticky .s-mail{background:#fff;color:var(--rose-dark);border:1.5px solid var(--rose-dark)}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">atelier Loop by shiho様向けに作成したホームページ見本です（提案デモ・写真はイメージ）</div>
+
+<header>
+  <div class="header-in">
+    <div class="logo">atelier Loop by shiho<small>NAIL SALON — NAKAZAKICHO, OSAKA</small></div>
+    <a class="header-tel" href="#">☎ 000-0000-0000</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=70" alt="手描きアートネイルのイメージ">
+  <div class="hero-body">
+    <div class="wrap">
+      <div class="hero-tags">
+        <span>中崎町駅 徒歩4分</span>
+        <span>プライベートサロン</span>
+        <span>痛ネイル・手描きアート</span>
+      </div>
+      <h1>指先に、<em>「好き」</em>を描く。<br>世界にひとつの手描きネイル。</h1>
+      <p>芸大出身ネイリストによる、繊細な手描きアートと個性派デザイン。<br>推し活の痛ネイルから、ニュアンス、ゆるかわアートまで。<br>中崎町のカフェのようなプライベート空間で、あなただけのネイルをお届けします。</p>
+      <div class="hero-badges">
+        <div><b>★4.9</b><small>Google評価（30件）</small></div>
+        <div><b>歴12年</b><small>オーナーネイリスト</small></div>
+        <div><b>2017年</b><small>中崎町オープン</small></div>
+      </div>
+      <div class="cta-stack">
+        <a class="btn btn-ig" href="#">Instagram DMで予約・相談する</a>
+        <a class="btn btn-mail" href="#">メールで問い合わせる</a>
+      </div>
+      <p class="cta-note" style="color:#e3ccc4">痛ネイル・キャラネイルのご相談はInstagramがおすすめです</p>
+    </div>
+  </div>
+</div>
+
+<!-- WORRIES -->
+<section class="worries">
+  <div class="wrap">
+    <p class="sec-label">Is this you?</p>
+    <h2 class="sec-title">こんなお悩み、ありませんか</h2>
+    <p class="sec-lead">ひとつでも当てはまったら、atelier Loopにご相談ください。</p>
+    <ul class="worry-list">
+      <li>推しの痛ネイルを頼みたいけど、描いてくれるサロンが見つからない</li>
+      <li>持ち込みデザインを「できません」と断られたことがある</li>
+      <li>シールや既製パーツではなく、手描きならではのニュアンスがほしい</li>
+      <li>10本バラバラのデザインや、個性派・ごてごてアートを思いきり楽しみたい</li>
+      <li>他店ではジェルが浮きやすく、持ちが悪い</li>
+      <li>大人数のサロンより、落ち着いた空間でゆっくり相談したい</li>
+    </ul>
+    <p class="closing">その「やってみたい」、<br>絵を描くように叶えるサロンです。</p>
+  </div>
+</section>
+
+<!-- STRENGTHS -->
+<section>
+  <div class="wrap">
+    <p class="sec-label">Our Strengths</p>
+    <h2 class="sec-title">atelier Loopが選ばれる理由</h2>
+    <p class="sec-lead">手描きの技術と、時間内でたっぷり楽しめるコース設計が自慢です。</p>
+
+    <div class="reason">
+      <p class="num">REASON 01</p>
+      <h3>芸大出身ネイリストの、繊細な手描きアート</h3>
+      <p>オーナーのSHIHOは京都造形芸術大学デザイン専攻卒、ネイリスト歴12年。個性派、繊細な手描き、痛ネイル、ポップ系が得意です。シールを使わずその場で描くからこそ生まれる、ライブ感のある仕上がりが特徴です。</p>
+    </div>
+
+    <div class="reason">
+      <p class="num">REASON 02</p>
+      <h3>痛ネイル・3Dキャラもおまかせ</h3>
+      <p>キャラクターの手描きイラストや3Dキャラアートに対応。推し活ネイルやイベント前の特別な一本に。デザインのご相談はInstagramで受け付けています。</p>
+    </div>
+
+    <div class="reason">
+      <p class="num">REASON 03</p>
+      <h3>「アートし放題」コースで、時間内たっぷり</h3>
+      <p>人気No.1は120分の「アートし放題」。パーツ乗せ放題、10本バラバラの持ち込みデザイン、ゆるい手描きアートまで、時間内で思いきり楽しめます。料金はコース制で分かりやすく、オフ込みのコースもご用意しています。</p>
+    </div>
+
+    <div class="reason">
+      <p class="num">REASON 04</p>
+      <h3>持ち込みデザイン・ニュアンスもOK</h3>
+      <p>「こんな感じにしたい」という画像やイメージをお持ちください。抽象的なイメージや具体的なご要望にも、期待を上回る仕上がりを目指して丁寧にカウンセリングします。</p>
+    </div>
+
+    <div class="reason">
+      <p class="num">REASON 05</p>
+      <h3>カフェのようなプライベート空間</h3>
+      <p>中崎町駅から徒歩4分、カフェのように落ち着いた雰囲気のプライベートサロン。他店では浮きやすい方も、まずはご相談ください。日常生活やお仕事への配慮、パーツの耐久性にも気を配ります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-sec" id="menu">
+  <div class="wrap">
+    <p class="sec-label">Menu &amp; Price</p>
+    <h2 class="sec-title">メニュー・料金</h2>
+    <p class="sec-lead">人気のアートコースを中心にご紹介します。</p>
+
+    <div class="menu-card">
+      <span class="pop">人気 No.1</span>
+      <h3>アートし放題 120プラス</h3>
+      <p>たっぷりアート、パーツ大小込み・乗せ放題。持ち込みデザイン10本バラバラ、ゆるい手描きアート、フォト1枚込み。ごてごて個性派さんにおすすめのコースです（オフ有・120分）。</p>
+      <div class="price-row">
+        <span class="first">新規</span>
+        <span class="price">¥11,500<small>（税込）</small></span>
+        <span class="normal">通常 ¥12,000</span>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <h3>アートし放題 120分ベーシック</h3>
+      <p>持ち込み、ニュアンス、アシメ、色鉛筆アート、小パーツ込み。初めてのアートし放題にもおすすめです（オフ有・120分）。</p>
+      <div class="price-row">
+        <span class="first">新規</span>
+        <span class="price">¥10,000<small>（税込）</small></span>
+        <span class="normal">通常 ¥11,000〜</span>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <h3>手描きイラストネイル 120分</h3>
+      <p>お時間内で手描きするイラストネイル。「概念ネイル」など、世界観を指先に落とし込むデザインに（オフ込み・120分）。</p>
+      <div class="price-row">
+        <span class="first">新規</span>
+        <span class="price">¥12,500<small>（税込）</small></span>
+        <span class="normal">通常 ¥13,000</span>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <h3>痛ネイル・3Dキャラ 150分</h3>
+      <p>3Dキャラまたは痛ネイル2本＋その他8本は時間内アート。推し活やイベント前のとっておきに（150分）。</p>
+      <div class="price-row">
+        <span class="first">新規</span>
+        <span class="price">¥15,000<small>（税込）</small></span>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <h3>マグネットネイル</h3>
+      <p>光の角度で表情が変わる、奥行きのある輝き。シンプルだけど印象に残る指先に。</p>
+      <div class="price-row">
+        <span class="price">¥8,000<small>（税込）</small></span>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <h3>フレンチネイル（クリアベース）</h3>
+      <p>色変えOK。ノーマルフレンチ、ストレートフレンチ対応。オフィスにもなじむ上品な仕上がりです。</p>
+      <div class="price-row">
+        <span class="first">新規</span>
+        <span class="price">¥7,500<small>（税込）</small></span>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <h3>バーチャルフレンチ（オフ込み）</h3>
+      <p>ベースカラー付き、グラデーションOK。ミラーネイル・マグネットネイルの追加も可能です（各＋¥1,000）。</p>
+      <div class="price-row">
+        <span class="first">新規</span>
+        <span class="price">¥8,500<small>（税込）</small></span>
+      </div>
+    </div>
+
+    <p class="menu-note">※長さ出しはアプレ（ジェルチップ）使用、1本追加¥550〜。長さ出し10本込みのシンプルコースも新登場。<br>※掲載価格はホットペッパービューティー掲載のクーポン価格をもとにしています。最新の料金はご予約時にご確認ください。</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <div class="wrap">
+    <p class="sec-label">Gallery</p>
+    <h2 class="sec-title">デザインギャラリー</h2>
+    <p class="sec-lead">実際の作品はInstagramで毎日更新中です。</p>
+    <div class="gallery-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=800&q=70" alt="痛ネイル・キャラアートのイメージ">
+        <figcaption>痛ネイル・キャラアート</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=70" alt="手描きアートのイメージ">
+        <figcaption>繊細な手描きアート</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=70" alt="ニュアンスネイルのイメージ">
+        <figcaption>ニュアンス・個性派</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=70" alt="マグネット・ミラーネイルのイメージ">
+        <figcaption>マグネット・ミラー</figcaption>
+      </figure>
+    </div>
+    <div class="cta-stack" style="margin-top:22px">
+      <a class="btn btn-ig" href="#">Instagramで作品を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="sec-label">Staff</p>
+    <h2 class="sec-title">ネイリスト紹介</h2>
+    <p class="sec-lead">絵心と技術で、指先の「好き」を形にします。</p>
+
+    <div class="staff-card">
+      <p class="role">OWNER / NAIL ARTIST</p>
+      <h3>SHIHO MAEDA</h3>
+      <p class="kana">シホ マエダ</p>
+      <p>京都造形芸術大学デザイン専攻（ファッションデザイン科）卒業。カジュアルアパレルブランド勤務、ネイルサロン勤務を経て、2017年8月に中崎町で atelier Loop by shiho をオープン。個性派、繊細な手描き、痛ネイル、ポップ系が得意です。</p>
+      <div class="cred">
+        <span>ネイリスト歴 12年</span>
+        <span>芸術大学デザイン専攻卒</span>
+        <span>痛ネイル</span>
+        <span>手描きアート</span>
+        <span>個性派・ポップ</span>
+      </div>
+    </div>
+
+    <div class="staff-card">
+      <p class="role">NAIL ARTIST</p>
+      <h3>MIKA NISHIMURA</h3>
+      <p class="kana">ミカ ニシムラ（出勤：月・水）</p>
+      <p>施術歴14年。かわいい「ゆる手描き」ネイルが得意です。おしゃれネイル、ニュアンス、ぷくぷくネイル、フレンチもおまかせください。指先から気分が上がるネイルのお手伝いをします。</p>
+      <div class="cred">
+        <span>施術歴 14年</span>
+        <span>ゆる手描き</span>
+        <span>ニュアンス</span>
+        <span>ぷくぷくネイル</span>
+      </div>
+    </div>
+
+    <div class="staff-card">
+      <p class="role">JUNIOR NAILIST</p>
+      <h3>HARUKA AOYAMA</h3>
+      <p class="kana">ハルカ アオヤマ</p>
+      <p>ジュニアネイリストとして在籍しています。メニュー・料金はお気軽にお問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="voices-sec">
+  <div class="wrap">
+    <p class="sec-label">Voices</p>
+    <h2 class="sec-title">お客様の声</h2>
+    <p class="sec-lead">ホットペッパービューティーでは、全項目5.0の評価をいただいています（口コミ19件）。</p>
+
+    <div class="voice">
+      <p class="stars">★★★★★</p>
+      <p>キャラネイルをお願いしました。キャラを見せて「やってほしい雰囲気」を伝えるだけで、イメージ通りにアレンジしていただけて大満足。お店の雰囲気や接客もとても良いですが、一番は技術力です。</p>
+      <p class="who">30代後半・女性（キャラネイル）</p>
+    </div>
+
+    <div class="voice">
+      <p class="stars">★★★★★</p>
+      <p>推しネイルをしていただきました。モチーフやメンバーカラーを取り入れつつも、おしゃれで可愛いデザインに。素敵なネイルで、可愛い手先で過ごせました。</p>
+      <p class="who">20代後半・女性（推しネイル）</p>
+    </div>
+
+    <div class="voice">
+      <p class="stars">★★★★★</p>
+      <p>抽象的なイメージを伝えただけなのに、期待以上の仕上がりに。パーツの持ちも良く、日常生活でも気になりませんでした。手描きのバリエーションの豊富さがすごいです。</p>
+      <p class="who">女性（アートし放題コース）</p>
+    </div>
+
+    <p class="sample-note">※お客様の声は、公開されている口コミをもとに作成したサンプル表記です。実際のお声に差し替えてご利用いただけます。</p>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section>
+  <div class="wrap">
+    <p class="sec-label">Access</p>
+    <h2 class="sec-title">アクセス・店舗情報</h2>
+    <p class="sec-lead">梅田からも歩ける、中崎町の隠れ家サロンです。</p>
+    <table class="access-table">
+      <tr><th>店名</th><td>atelier Loop by shiho（アトリエループ バイ シホ）</td></tr>
+      <tr><th>住所</th><td>〒530-0015<br>大阪府大阪市北区中崎西2-4-35 RAGビル 2階</td></tr>
+      <tr><th>アクセス</th><td>地下鉄谷町線「中崎町」駅 徒歩4分<br>「大阪」駅・「梅田」駅 徒歩10分</td></tr>
+      <tr><th>営業時間</th><td>10:00〜20:00（要確認）</td></tr>
+      <tr><th>電話</th><td><a href="#">000-0000-0000</a></td></tr>
+      <tr><th>Instagram</th><td><a href="#">@your_salon</a></td></tr>
+      <tr><th>メール</th><td><a href="#">info@example.com</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="sec-label">FAQ</p>
+    <h2 class="sec-title">よくあるご質問</h2>
+    <p class="sec-lead">ご予約前の疑問にお答えします。</p>
+
+    <div class="faq-item">
+      <h3>痛ネイルやキャラネイルは、どうやって頼めばいいですか？</h3>
+      <p>Instagram（@your_salon）のDMで、描いてほしいキャラクターやイメージ画像を送ってご相談ください。3Dキャラ・痛ネイルは150分コースでのご案内です。</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>持ち込みデザインはできますか？</h3>
+      <p>はい。「アートし放題」コースでは持ち込みデザインに対応しています。10本バラバラのデザインや、ニュアンス、アシンメトリーもOKです。</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>オフは含まれていますか？</h3>
+      <p>コースにより異なります。バーチャルフレンチや手描きイラストネイルなど、オフ込みのコースもご用意しています。ご予約時にご確認ください。</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>長さ出しはできますか？</h3>
+      <p>はい。アプレというジェル素材のチップを使用しています。1本追加¥550〜、長さ出し10本込みのシンプルデザインコースもございます。</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>ネイルが浮きやすいのですが…</h3>
+      <p>他店では浮きやすい方もご相談ください。丁寧なカウンセリングと下処理で、持ちの良い仕上がりを目指します。お仕事や生活スタイルに合わせたご提案も可能です。</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>予約方法を教えてください。</h3>
+      <p>InstagramのDM、メール（info@example.com）、お電話（000-0000-0000）、ホットペッパービューティーからご予約いただけます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <p class="sec-label" style="color:#f3d9c8">Reservation</p>
+    <h2 class="sec-title">まずは、デザインのご相談から。</h2>
+    <p>「こんなネイル、できるかな？」というご相談だけでも大歓迎です。<br>InstagramのDMかメールで、お気軽にご連絡ください。</p>
+    <div class="cta-stack">
+      <a class="btn btn-ig" href="#">Instagram DMで予約・相談する</a>
+      <a class="btn btn-mail" href="#">メールで問い合わせる</a>
+    </div>
+    <p class="cta-note">お電話はこちら：<a href="#" style="text-decoration:underline">000-0000-0000</a></p>
+  </div>
+</section>
+
+<footer>
+  <p class="f-name">atelier Loop by shiho</p>
+  <p>〒530-0015 大阪府大阪市北区中崎西2-4-35 RAGビル 2階<br>
+  中崎町駅 徒歩4分／大阪駅・梅田駅 徒歩10分<br>
+  TEL 000-0000-0000</p>
+  <p style="margin-top:14px">※本ページはホームページ制作の提案デモです。掲載内容は公開情報をもとに作成しており、最新の情報は店舗へご確認ください。</p>
+</footer>
+
+<!-- STICKY CTA -->
+<div class="sticky">
+  <div class="sticky-in">
+    <a class="s-tel" href="#">☎ 電話</a>
+    <a class="s-ig" href="#">Instagram DM</a>
+    <a class="s-mail" href="#">メール</a>
+  </div>
+</div>
+
+</body>
+</html>

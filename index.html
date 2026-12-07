@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yamada Web Works｜大阪の小さな店舗向けLP・ホームページ制作</title>
+<meta name="description" content="大阪の小さな店舗・事業者様向けのLP・ホームページ制作。制作費15,000円〜、月額費用なし、スマホ対応。修正は納品前3回まで無料。">
+<style>
+  :root{
+    --ink:#1f2937; --sub:#5b6472; --line:#e5e7eb;
+    --accent:#2563eb; --accent-dark:#1e40af;
+    --bg:#ffffff; --bg-soft:#f7f9fc; --card:#ffffff;
+    --tag:#eef2ff; --tag-ink:#3730a3;
+    --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:50}
+  .header-in{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+  .logo{font-weight:800;font-size:18px;letter-spacing:.02em;color:var(--ink)}
+  .logo small{display:block;font-size:11px;font-weight:600;color:var(--sub);letter-spacing:.08em}
+  .header-cta{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
+  .header-cta:hover{background:var(--accent-dark)}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,#eff6ff 0%,#ffffff 70%);padding:56px 0 48px;text-align:center}
+  .hero .kicker{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--sub);font-size:13px;font-weight:700;padding:5px 14px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:30px;line-height:1.45;font-weight:800;letter-spacing:.01em}
+  .hero h1 .hl{color:var(--accent)}
+  .hero p.lead{margin:18px auto 0;max-width:620px;color:var(--sub);font-size:16px}
+  .hero-points{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 30px}
+  .hero-points span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:16px;padding:14px 32px;border-radius:999px;box-shadow:0 8px 20px rgba(37,99,235,.25)}
+  .btn:hover{background:var(--accent-dark)}
+  .hero-note{margin-top:12px;font-size:13px;color:var(--sub)}
+
+  /* Sections */
+  section{padding:52px 0}
+  section.soft{background:var(--bg-soft)}
+  .sec-head{text-align:center;margin-bottom:30px}
+  .sec-head .en{font-size:12px;font-weight:800;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+  .sec-head h2{font-size:24px;font-weight:800;margin-top:6px}
+  .sec-head p{color:var(--sub);font-size:14.5px;margin-top:8px;max-width:640px;margin-left:auto;margin-right:auto}
+
+  /* Cards */
+  .grid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+  .card:hover{box-shadow:0 10px 28px rgba(15,23,42,.08);transform:translateY(-2px)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .tag{background:var(--tag);color:var(--tag-ink);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+  .tag.sample{background:#fef3c7;color:#92400e}
+  .card h3{font-size:18px;font-weight:800;line-height:1.5}
+  .card p{color:var(--sub);font-size:14.5px;margin-top:8px;flex:1}
+  .card .view{margin-top:16px;font-weight:800;font-size:14.5px}
+  .card .view::after{content:" →"}
+
+  /* Pricing */
+  .price-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:640px){.price-grid{grid-template-columns:1fr 1fr}}
+  .price-card{background:#fff;border:2px solid var(--accent);border-radius:var(--radius);padding:26px;text-align:center}
+  .price-card.plain{border:1px solid var(--line)}
+  .price-card .name{font-weight:800;font-size:17px}
+  .price-card .amount{font-size:32px;font-weight:800;margin:10px 0 4px}
+  .price-card .amount small{font-size:14px;font-weight:700;color:var(--sub)}
+  .price-card p{color:var(--sub);font-size:14px}
+  .options{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .options h3{font-size:16px;font-weight:800;margin-bottom:12px}
+  .options table{width:100%;border-collapse:collapse;font-size:14.5px}
+  .options td{padding:9px 4px;border-bottom:1px solid var(--line)}
+  .options tr:last-child td{border-bottom:none}
+  .options td:last-child{text-align:right;font-weight:800;white-space:nowrap}
+  .price-note{margin-top:14px;font-size:13px;color:var(--sub);text-align:center}
+
+  /* Flow */
+  .flow{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:640px){.flow{grid-template-columns:repeat(5,1fr)}}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;text-align:center}
+  .step .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:15px;margin-bottom:10px}
+  .step h3{font-size:15px;font-weight:800}
+  .step p{font-size:13px;color:var(--sub);margin-top:6px;line-height:1.65}
+
+  /* Next support */
+  .next-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:640px){.next-grid{grid-template-columns:repeat(3,1fr)}}
+  .next-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .next-card h3{font-size:16px;font-weight:800;margin-bottom:8px}
+  .next-card p{font-size:14px;color:var(--sub)}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto}
+  details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:12px}
+  summary{font-weight:800;font-size:15.5px;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"Q. ";color:var(--accent)}
+  details p{color:var(--sub);font-size:14.5px;margin-top:10px}
+
+  /* CTA */
+  .cta-box{background:linear-gradient(160deg,#1e40af,#2563eb);color:#fff;border-radius:20px;padding:40px 24px;text-align:center}
+  .cta-box h2{font-size:24px;font-weight:800;line-height:1.5}
+  .cta-box p{margin:12px auto 24px;max-width:560px;font-size:15px;opacity:.92}
+  .cta-box .btn{background:#fff;color:var(--accent-dark);box-shadow:none}
+  .cta-box .mail{margin-top:14px;font-size:14px;opacity:.9;word-break:break-all}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 36px;text-align:center;color:var(--sub);font-size:13.5px}
+  footer .fname{font-weight:800;color:var(--ink);font-size:15px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <div class="logo">Yamada Web Works<small>ヤマダウェブワークス</small></div>
+    <a class="header-cta" href="mailto:ayoujie611@gmail.com?subject=LP・ホームページ制作の相談">メールで相談する</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="kicker">大阪の小さな店舗・事業者様向け</span>
+    <h1>小さな店舗の集客ページを、<br><span class="hl">月額費用なし</span>で。</h1>
+    <p class="lead">LP・ホームページの制作を、1ページ15,000円から。スマホ対応は標準装備。「作って終わり」ではなく、その先の予約導線や顧客管理まで一緒に考えます。</p>
+    <div class="hero-points">
+      <span>LP制作 15,000円〜</span>
+      <span>月額費用なし</span>
+      <span>スマホ対応</span>
+      <span>修正は納品前3回まで無料</span>
+    </div>
+    <a class="btn" href="mailto:ayoujie611@gmail.com?subject=LP・ホームページ制作の相談">まずはメールで相談する</a>
+    <p class="hero-note">ご相談・お見積りは無料です。しつこい営業はいたしません。</p>
+  </div>
+</div>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">Works</div>
+      <h2>制作実績</h2>
+      <p>知人の事業向けに制作したサイトです。整体院・教室・企業サイトなど、小さな事業者様の集客ページを中心に制作しています。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="tags"><span class="tag">整体・店舗</span></div>
+        <h3>鍼灸整体院 Trust</h3>
+        <p>お悩み訴求から予約導線までを1ページにまとめた、整体院のホームページ。LINE予約への導線を軸に構成しました。</p>
+        <a class="view" href="https://trust-seitai.pages.dev/" target="_blank" rel="noopener">サイトを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag">バレエ教室</span></div>
+        <h3>miki ballet studio</h3>
+        <p>講師紹介・クラス案内・料金表・体験レッスン導線を備えたバレエ教室のホームページ。</p>
+        <a class="view" href="https://miki-ballet-preview.pages.dev/" target="_blank" rel="noopener">サイトを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag">企業サイト</span></div>
+        <h3>カレイドスポーツマネジメント</h3>
+        <p>スポーツマネジメント会社のコーポレートサイト。事業紹介と問い合わせ導線を整理しました。</p>
+        <a class="view" href="https://kaleido-preview.pages.dev/" target="_blank" rel="noopener">サイトを見る</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="samples" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">Samples</div>
+      <h2>サンプル制作</h2>
+      <p>業種ごとの見本として制作した架空のサンプルです。「うちの店だとどんなページになるか」のイメージにお使いください。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="tags"><span class="tag sample">サンプル</span><span class="tag">美容コスメ</span></div>
+        <h3>Lumière（オールインワン美容液）</h3>
+        <p>商品の魅力と購入導線を1ページに凝縮した、美容コスメの販売LP。</p>
+        <a class="view" href="https://ayoujie611-bit.github.io/web-portfolio/cosmetic-lp/" target="_blank" rel="noopener">サンプルを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag sample">サンプル</span><span class="tag">歯科</span></div>
+        <h3>あおぞら歯科クリニック</h3>
+        <p>「歯医者が苦手」な方への訴求を軸にした、歯科クリニックの集客LP。</p>
+        <a class="view" href="https://ayoujie611-bit.github.io/web-portfolio/clinic-lp/" target="_blank" rel="noopener">サンプルを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag sample">サンプル</span><span class="tag">パーソナルジム</span></div>
+        <h3>REBORN</h3>
+        <p>体験申込への導線を設計した、パーソナルジムの集客LP。</p>
+        <a class="view" href="https://ayoujie611-bit.github.io/web-portfolio/gym-lp/" target="_blank" rel="noopener">サンプルを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag sample">サンプル</span><span class="tag">飲食店</span></div>
+        <h3>FORNO（薪窯ピッツェリア）</h3>
+        <p>写真メインで店の世界観を伝える、飲食店向けLP。</p>
+        <a class="view" href="https://ayoujie611-bit.github.io/web-portfolio/restaurant-lp/" target="_blank" rel="noopener">サンプルを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag sample">サンプル</span><span class="tag">経営コンサル</span></div>
+        <h3>グロウスパートナーズ</h3>
+        <p>信頼感と実績訴求を重視した、経営コンサルティング向けLP。</p>
+        <a class="view" href="https://ayoujie611-bit.github.io/web-portfolio/consulting-lp/" target="_blank" rel="noopener">サンプルを見る</a>
+      </article>
+      <article class="card">
+        <div class="tags"><span class="tag sample">サンプル</span><span class="tag">起業スクール</span></div>
+        <h3>START LAB</h3>
+        <p>受講申込への導線を設計した、起業スクール向けLP。</p>
+        <a class="view" href="https://ayoujie611-bit.github.io/web-portfolio/startup-school-lp/" target="_blank" rel="noopener">サンプルを見る</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">Price</div>
+      <h2>料金</h2>
+      <p>月額費用はかかりません。制作費のみのシンプルな料金体系です。</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="name">LP制作（1ページ）</div>
+        <div class="amount">15,000<small>円（税込）</small></div>
+        <p>スマホ対応／電話・LINE・Instagram等の予約・問い合わせ導線／基本SEO（タイトル・説明文）込み</p>
+      </div>
+      <div class="price-card plain">
+        <div class="name">小規模ホームページ（3〜5ページ）</div>
+        <div class="amount">30,000<small>円〜（税込）</small></div>
+        <p>トップ＋メニュー＋アクセスなど、教室・店舗向けの基本構成</p>
+      </div>
+    </div>
+    <div class="options">
+      <h3>オプション</h3>
+      <table>
+        <tr><td>文案作成（ヒアリングシートから訴求文案を一式作成）</td><td>+5,000円</td></tr>
+        <tr><td>予約導線の集約（分散した予約システムを1導線に整理・設置）</td><td>+5,000円</td></tr>
+        <tr><td>Googleビジネスプロフィール整備（登録・写真・営業時間・HPリンク）</td><td>+5,000円</td></tr>
+        <tr><td>納品後の修正（文言・写真差し替え等の軽微な変更／1回）</td><td>3,000円</td></tr>
+      </table>
+    </div>
+    <p class="price-note">修正は納品前に3回まで無料です。デザインの方向性を変えるような大幅な作り直しは、別途お見積りします。</p>
+  </div>
+</section>
+
+<section id="flow" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">Flow</div>
+      <h2>制作の流れ</h2>
+    </div>
+    <div class="flow">
+      <div class="step"><span class="num">1</span><h3>ご相談</h3><p>メールまたはDMでご連絡ください。ご相談・お見積りは無料です。</p></div>
+      <div class="step"><span class="num">2</span><h3>ヒアリング</h3><p>ヒアリングシートで、お店の強みや載せたい情報をうかがいます。</p></div>
+      <div class="step"><span class="num">3</span><h3>制作</h3><p>お支払い確認後に制作開始。LPは約7日、HPは約14日が目安です。</p></div>
+      <div class="step"><span class="num">4</span><h3>ご確認・修正</h3><p>確認用ページをお見せします。修正は3回まで無料です。</p></div>
+      <div class="step"><span class="num">5</span><h3>公開・納品</h3><p>公開URLとHTMLファイル一式をお渡しします。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="next">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">Next Step</div>
+      <h2>作った、その先まで</h2>
+      <p>ページは集客の入口です。慣れてきたら、こんな支援もできます。</p>
+    </div>
+    <div class="next-grid">
+      <div class="next-card"><h3>予約導線の整備</h3><p>LINE公式アカウントの開設支援や、バラバラになった予約システムの統一をお手伝いします。</p></div>
+      <div class="next-card"><h3>顧客管理の仕組み化</h3><p>予約・来店履歴の管理や、リピートにつながるLINE配信の設計など、続けられる形に整えます。</p></div>
+      <div class="next-card"><h3>業務のDX支援</h3><p>売上集計・シフト・在庫などの手作業を、スプレッドシートや自動化でラクにする支援も可能です。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="en">FAQ</div>
+      <h2>よくある質問</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>納期はどれくらいですか？</summary>
+        <p>LPは約7日、小規模ホームページは約14日が目安です（ヒアリングシートの回収後から起算します）。</p>
+      </details>
+      <details>
+        <summary>修正は何回までできますか？</summary>
+        <p>納品前に3回まで無料です。納品後の文言・写真差し替えなどの軽微な修正は、1回3,000円で承ります。</p>
+      </details>
+      <details>
+        <summary>支払いのタイミングを教えてください。</summary>
+        <p>制作開始前のお支払いをお願いしています。全額が難しい場合は、半額の手付金でも開始できます（残額は納品時）。お支払い先はPayPay銀行です。</p>
+      </details>
+      <details>
+        <summary>ドメインやサーバー代はかかりますか？</summary>
+        <p>基本は無料ホスティングで公開するため、月額費用はかかりません。独自ドメインをご希望の場合のみ、ドメインの取得・費用はお客様のご負担となります（設定は支援します）。</p>
+      </details>
+      <details>
+        <summary>写真や文章が用意できていなくても大丈夫ですか？</summary>
+        <p>大丈夫です。写真はフリー素材で代替できますし、文章はオプションの文案作成（+5,000円）でヒアリングから一式お作りできます。</p>
+      </details>
+      <details>
+        <summary>対応エリアはどこですか？</summary>
+        <p>大阪を中心に、オンラインで全国対応しています。やりとりはメール・LINE等で完結できます。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>「うちの店でも使える？」<br>まずは見本からどうぞ</h2>
+      <p>ご相談いただければ、お店に合わせた進め方をご提案します。見ていただくだけでも大丈夫です。</p>
+      <a class="btn" href="mailto:ayoujie611@gmail.com?subject=LP・ホームページ制作の相談">メールで相談する</a>
+      <div class="mail">ayoujie611@gmail.com</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">Yamada Web Works（ヤマダウェブワークス）</div>
+    <p>事業者：山田 祐介（大阪府大阪市）<br>
+    連絡先：<a href="mailto:ayoujie611@gmail.com">ayoujie611@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
